@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detalle</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color: #131b2b;">
+  <nav class="navbar navbar-expand-lg border-bottom" style="background-color: #24344c;">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html" style="color: #9beb04;">Lacra</a>
+    </div>
+  </nav>
+
+  <div class="container py-4">
+    <a href="index.html" class="btn mb-4" style="background-color: #9beb04;">⬅ Volver</a>
+    <div id="detail"></div>
+  </div>
+
+  <main class="container py-5" id="detalle-container">
+    <!-- Aquí se inyecta la info -->
+  </main>
+
+  <script>
+    async function loadData() {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id");
+      try {
+        const res = await fetch("./data/thumbnails.json");
+        const data = await res.json();
+        const item = data.find(d => d.id === id);
+
+        if (!item) {
+          document.getElementById("detalle-container").innerHTML = `
+            <div class="alert alert-danger">No se encontró el elemento solicitado.</div>`;
+          return;
+        }
+
+        // --- Info personal ---
+        let infoHtml = `
+        <div class="row mb-5">
+          <div class="col-md-4 text-center">
+            <img src="${item.info_personal.foto}" alt="${item.info_personal.nombre}" class="img-fluid shadow mb-3" style="width: 100%; height: 100%; max-width: 250px; max-height: 250px; object-fit: cover; border-radius: 15px;">
+          </div>
+          <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+              <div class="card-body">
+                <h2 class="card-title fw-bold mb-3">${item.info_personal.nombre}</h2>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item"><strong>Edad:</strong> ${item.info_personal.edad}</li>
+                  <li class="list-group-item"><strong>Dirección:</strong> ${item.info_personal.direccion}</li>
+                  <li class="list-group-item"><strong>Celular:</strong> ${item.info_personal.celular}</li>
+                  <li class="list-group-item"><strong>Trabajo:</strong> ${item.info_personal.trabajo}</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        `;
+
+        // --- Evidencias en filas de 3 ---
+        let evidenciasHtml = "<h3 class='fw-semibold mb-4' style='color: white;'>Evidencias</h3><div class='row g-4'>";
+        item.evidencias.forEach((ev, i) => {
+          // Detectar si es video (extensiones comunes: mp4, webm, ogg)
+          const isVideo = /\.(mp4|webm|ogg)$/i.test(ev);
+
+          evidenciasHtml += `
+            <div class="col-md-4">
+              <div class="card shadow-sm border-0 h-100">
+                ${isVideo 
+                  ? `<video class="card-img-top rounded" controls>
+                      <source src="${ev}" type="video/${ev.split('.').pop()}">
+                      Tu navegador no soporta la reproducción de videos.
+                    </video>`
+                  : `<img src="${ev}" class="card-img-top rounded" alt="Evidencia ${i+1}">`
+                }
+              </div>
+            </div>
+          `;
+        });
+        evidenciasHtml += "</div>";
+
+        document.getElementById("detalle-container").innerHTML = infoHtml + evidenciasHtml;
+
+      } catch (e) {
+        document.getElementById("detalle-container").innerHTML =
+          `<div class="alert alert-danger">Error cargando datos.</div>`;
+        console.error("Error cargando datos:", e);
+      }
+    }
+
+    loadData();
+  </script>
+</body>
+</html>

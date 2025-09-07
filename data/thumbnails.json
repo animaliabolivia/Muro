@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1",
+    "title": "Cosme Fulanito",
+    "description": "Descripción breve del Proyecto A. Ejemplo de tarjeta con imagen y enlace a detalle.",
+    "image": "https://picsum.photos/seed/proyecto-a/800/500",
+    "link": "thumbnail.html?id=1",
+    "evidencias": [
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Cosme Fulanito",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/proyecto-a/800/500"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Andres Guzman",
+    "description": "Descripción breve del Proyecto B. Cargado dinámicamente desde JSON.",
+    "image": "https://picsum.photos/seed/proyecto-b/800/500",
+    "link": "thumbnail.html?id=2",
+    "evidencias": [
+      "https://picsum.photos/seed/proyecto-b/800/500",
+      "https://picsum.photos/seed/proyecto-b/800/500",
+      "https://picsum.photos/seed/proyecto-b/800/500",
+      "https://picsum.photos/seed/proyecto-b/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Andres Guzman",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/proyecto-b/800/500"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Bernado Ortiz",
+    "description": "Ejemplo de un tercer elemento con texto más largo para ver el ajuste.",
+    "image": "https://picsum.photos/seed/galeria-c/800/500",
+    "link": "thumbnail.html?id=3",
+    "evidencias": [
+      "https://picsum.photos/seed/galeria-c/800/500",
+      "https://picsum.photos/seed/galeria-c/800/500",
+      "https://picsum.photos/seed/galeria-c/800/500",
+      "https://picsum.photos/seed/galeria-c/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Bernado Ortiz",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/galeria-c/800/500"
+    }
+  },
+  {
+    "id": "4",
+    "title": "Guillermo Oros",
+    "description": "Otro elemento de demostración con miniatura y detalle.",
+    "image": "https://picsum.photos/seed/demo-d/800/500",
+    "link": "thumbnail.html?id=4",
+    "evidencias": [
+      "https://picsum.photos/seed/demo-d/800/500",
+      "https://picsum.photos/seed/demo-d/800/500",
+      "https://picsum.photos/seed/demo-d/800/500",
+      "https://picsum.photos/seed/demo-d/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Guillermo Oros",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/demo-d/800/500"
+    }
+  },
+  {
+    "id": "5",
+    "title": "Sandra Alcazar",
+    "description": "Item con título y descripción para probar el buscador.",
+    "image": "https://picsum.photos/seed/ejemplo-e/800/500",
+    "link": "thumbnail.html?id=5",
+    "evidencias": [
+      "https://picsum.photos/seed/ejemplo-e/800/500",
+      "https://picsum.photos/seed/ejemplo-e/800/500",
+      "https://picsum.photos/seed/ejemplo-e/800/500",
+      "https://picsum.photos/seed/ejemplo-e/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Sandra Alcazar",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/ejemplo-e/800/500"
+    }
+  },
+  {
+    "id": "6",
+    "title": "Natalia Ledezma",
+    "description": "Tarjeta con imagen remota. Puedes reemplazarla por archivos en /img.",
+    "image": "https://picsum.photos/seed/muestra-f/800/500",
+    "link": "thumbnail.html?id=6",
+    "evidencias": [
+      "https://picsum.photos/seed/muestra-f/800/500",
+      "https://picsum.photos/seed/muestra-f/800/500",
+      "https://picsum.photos/seed/muestra-f/800/500",
+      "https://picsum.photos/seed/muestra-f/800/500",
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "info_personal": {
+      "nombre": "Natalia Ledezma",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/muestra-f/800/500"
+    }
+  },
+  {
+    "id": "7",
+    "title": "Cosme Fulanito 2",
+    "description": "Descripción breve del Proyecto A. Ejemplo de tarjeta con imagen y enlace a detalle.",
+    "image": "https://picsum.photos/seed/proyecto-a/800/500",
+    "link": "thumbnail.html?id=1",
+    "evidencias": [
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500",
+      "https://picsum.photos/seed/proyecto-a/800/500"
+    ],
+    "info_personal": {
+      "nombre": "Cosme Fulanito",
+      "edad": 23,
+      "direccion": "Calle Falsa 123, Ciudad",
+      "celular": "72011009",
+      "trabajo": "Banco Sol (cajero)",
+      "foto": "https://picsum.photos/seed/proyecto-a/800/500"
+    }
+  }
+]
